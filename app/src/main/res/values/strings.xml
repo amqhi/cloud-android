@@ -65,15 +65,6 @@
     <string name="settings_title">Settings</string>
     <string name="navigation_bar_style_normal">Normal</string>
     <string name="navigation_bar_style_transparent">Transparent</string>
-    <string name="login_title">Hello.</string>
-    <string name="instance_url_hint">https://your-server.com</string>
-    <string name="register_title">Welcome.</string>
-    <string name="email_hint">Email</string>
-    <string name="password_hint">Password</string>
-    <string name="sign_in">Sign In</string>
-    <string name="sign_up">Sign Up</string>
-    <string name="confirm_password_hint">Confirm Password</string>
-    <string name="name_hint">Name</string>
     <string name="upload_notification_channel">Uploads</string>
     <string name="upload_progress_bytes">%1$s / %2$s</string>
     <string name="upload_progress_file">File</string>

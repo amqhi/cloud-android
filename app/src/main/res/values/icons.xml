@@ -6,7 +6,6 @@
   -->
 
 <resources>
-    <string name="icon_door" translatable="false">&#xe90e;</string>
     <string name="icon_gear" translatable="false">&#xe90f;</string>
     <string name="icon_move" translatable="false">&#xe909;</string>
     <string name="icon_magnifying_glass" translatable="false">&#xe900;</string>

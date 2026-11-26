@@ -9,7 +9,6 @@
     <string name="app_name">클라우드</string>
     <string name="account_button">계정</string>
     <string name="settings_title">설정</string>
-    <string name="login_title">오셨군요.</string>
     <string name="file_options">파일 옵션</string>
     <string name="current_path">현재 경로</string>
     <string name="refresh_failure">새로고침 응답을 읽지 못했습니다</string>

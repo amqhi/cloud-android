@@ -51,6 +51,7 @@ import com.amqhi.shared.core.ItemAttributes
 import com.amqhi.shared.core.ItemStatus
 import com.amqhi.shared.core.ItemSummary
 import com.amqhi.shared.core.ItemType
+import com.amqhi.shared.ui.AuthActivityBase
 import com.amqhi.shared.ui.FilesFragment
 import com.amqhi.shared.ui.FilesHost
 import com.amqhi.shared.ui.MoveItemsHost
@@ -859,7 +860,7 @@ class MainActivity : AppCompatActivity(), UpdateListener, FilesHost, MoveItemsHo
             }
             EventCode.RE_LOGIN_REQUIRED -> {
                 val intent = Intent(this, AuthActivity::class.java)
-                intent.putExtra(AuthActivity.EXTRA_LAUNCH_TYPE, AuthActivity.LAUNCH_RELOGIN)
+                intent.putExtra(AuthActivityBase.EXTRA_LAUNCH_TYPE, AuthActivityBase.LAUNCH_RELOGIN)
                 startActivity(intent)
             }
             EventCode.LOGOUT_SUCCESS -> {
@@ -882,11 +883,11 @@ class MainActivity : AppCompatActivity(), UpdateListener, FilesHost, MoveItemsHo
             EventCode.LOGIN_REQUIRED -> {
                 val intent = Intent(this, AuthActivity::class.java)
                 val launchType = if (Core.getUsers().isEmpty()) {
-                    AuthActivity.LAUNCH_FIRST
+                    AuthActivityBase.LAUNCH_FIRST
                 } else {
-                    AuthActivity.LAUNCH_ADD_USER
+                    AuthActivityBase.LAUNCH_ADD_USER
                 }
-                intent.putExtra(AuthActivity.EXTRA_LAUNCH_TYPE, launchType)
+                intent.putExtra(AuthActivityBase.EXTRA_LAUNCH_TYPE, launchType)
                 startActivity(intent)
             }
             EventCode.REFRESH_SUCCESS -> {
